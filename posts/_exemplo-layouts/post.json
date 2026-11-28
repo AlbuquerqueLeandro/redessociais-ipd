@@ -1,0 +1,12 @@
+{
+  "titulo_interno": "Exemplo de todos os layouts (não publicar)",
+  "formato": "feed",
+  "slides": [
+    {"layout": "capa", "paleta": "marinho", "kicker": "LIDERANÇA", "titulo": "3 sinais de que seu líder está *apagando incêndio* em vez de liderar"},
+    {"layout": "lista", "paleta": "claro", "titulo": "Os sinais", "itens": ["Decide tudo sozinho e o time só *executa*", "Reage ao imprevisto antes de entender o que mudou", "Cobra resultado, mas não deixa claro o que espera"]},
+    {"layout": "texto", "paleta": "petroleo", "titulo": "O desgaste é *consequência*", "texto": "Quando falta clareza, cada um preenche a lacuna do seu jeito. Quando falta reconhecimento, o esforço extra some."},
+    {"layout": "numero", "paleta": "grafite", "numero": "70%", "texto": "da variação no engajamento de uma equipe é explicada pelo *gestor* direto.", "fonte": "Fonte: Gallup, State of the American Manager"},
+    {"layout": "citacao", "paleta": "branco", "texto": "Ninguém muda quem não quer. Mas o líder cria as condições para as pessoas *quererem*.", "autor": "Leandro Albuquerque · Fundador do IPD"},
+    {"layout": "cta", "paleta": "ciano", "titulo": "Agenda 2027 aberta para palestras e treinamentos", "botao": "Agende 30 minutos", "contato": "Link na bio · WhatsApp 21 99069-2734"}
+  ]
+}

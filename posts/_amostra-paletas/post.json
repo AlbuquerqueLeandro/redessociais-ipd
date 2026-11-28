@@ -1,0 +1,54 @@
+{
+  "titulo_interno": "Amostra das 6 paletas",
+  "formato": "feed",
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "kicker": "PALETA · MARINHO",
+      "titulo": "Sua empresa *investe* em líderes ou espera que aprendam com os *erros*?",
+      "subtitulo": "Padrão da marca. Usar em capas, frases fortes e ofertas.",
+      "tamanho": 64
+    },
+    {
+      "layout": "capa",
+      "paleta": "claro",
+      "kicker": "PALETA · CLARO",
+      "titulo": "Sua empresa *investe* em líderes ou espera que aprendam com os *erros*?",
+      "subtitulo": "Fundo claro para quebrar a sequência escura do feed. Bom para listas e dados.",
+      "tamanho": 64
+    },
+    {
+      "layout": "capa",
+      "paleta": "ciano",
+      "kicker": "PALETA · CIANO",
+      "titulo": "Sua empresa *investe* em líderes ou espera que aprendam com os *erros*?",
+      "subtitulo": "Fundo de impacto. Usar com moderação (no máximo 1 a cada 6 posts), em chamadas e perguntas.",
+      "tamanho": 64
+    },
+    {
+      "layout": "capa",
+      "paleta": "petroleo",
+      "kicker": "PALETA · PETROLEO",
+      "titulo": "Sua empresa *investe* em líderes ou espera que aprendam com os *erros*?",
+      "subtitulo": "Azul-petróleo profundo. Variação sóbria do marinho para conteúdos de liderança e NR-1.",
+      "tamanho": 64
+    },
+    {
+      "layout": "capa",
+      "paleta": "branco",
+      "kicker": "PALETA · BRANCO",
+      "titulo": "Sua empresa *investe* em líderes ou espera que aprendam com os *erros*?",
+      "subtitulo": "Branco limpo, estilo editorial. Bom para citações e depoimentos.",
+      "tamanho": 64
+    },
+    {
+      "layout": "capa",
+      "paleta": "grafite",
+      "kicker": "PALETA · GRAFITE",
+      "titulo": "Sua empresa *investe* em líderes ou espera que aprendam com os *erros*?",
+      "subtitulo": "Cinza grafite premium. Alternativa neutra para dados de mercado (RADAR IPD).",
+      "tamanho": 64
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "marca": "IPD | Instituto Poder & Direção · Treinamento e Desenvolvimento",
+  "assinatura": "Inteligência prepara. Comportamento decide.",
+  "fonte": "Poppins (Bold para títulos, Medium para apoio, Regular para texto)",
+  "cores_base": {
+    "marinho": "#06111E",
+    "ciano": "#5CDBF5",
+    "branco": "#FFFFFF"
+  },
+  "paletas": {
+    "marinho": {
+      "descricao": "Padrão da marca. Usar em capas, frases fortes e ofertas.",
+      "fundo": "#06111E", "fundo2": "#0B2540", "titulo": "#FFFFFF", "texto": "#C9D6E3", "destaque": "#5CDBF5", "logo": "claro"
+    },
+    "claro": {
+      "descricao": "Fundo claro para quebrar a sequência escura do feed. Bom para listas e dados.",
+      "fundo": "#F3F6F9", "fundo2": "#E6EDF3", "titulo": "#06111E", "texto": "#2B3A4A", "destaque": "#0A8FB0", "logo": "escuro"
+    },
+    "ciano": {
+      "descricao": "Fundo de impacto. Usar com moderação (no máximo 1 a cada 6 posts), em chamadas e perguntas.",
+      "fundo": "#5CDBF5", "fundo2": "#8BE6F8", "titulo": "#06111E", "texto": "#0B2540", "destaque": "#FFFFFF", "logo": "escuro"
+    },
+    "petroleo": {
+      "descricao": "Azul-petróleo profundo. Variação sóbria do marinho para conteúdos de liderança e NR-1.",
+      "fundo": "#0B2E3C", "fundo2": "#124457", "titulo": "#FFFFFF", "texto": "#CFE3EA", "destaque": "#5CDBF5", "logo": "claro"
+    },
+    "branco": {
+      "descricao": "Branco limpo, estilo editorial. Bom para citações e depoimentos.",
+      "fundo": "#FFFFFF", "fundo2": "#F3F6F9", "titulo": "#06111E", "texto": "#3A4756", "destaque": "#0A8FB0", "logo": "escuro"
+    },
+    "grafite": {
+      "descricao": "Cinza grafite premium. Alternativa neutra para dados de mercado (RADAR IPD).",
+      "fundo": "#1C2230", "fundo2": "#262E3F", "titulo": "#FFFFFF", "texto": "#C4CBD6", "destaque": "#5CDBF5", "logo": "claro"
+    }
+  },
+  "rotacao_sugerida": ["marinho", "claro", "petroleo", "branco", "marinho", "grafite", "ciano"],
+  "formatos": {
+    "feed": [1080, 1350],
+    "quadrado": [1080, 1080],
+    "story": [1080, 1920],
+    "linkedin": [1200, 1500]
+  }
+}
