@@ -44,9 +44,11 @@ def rich(text, accent):
     return t.replace("\n", "<br>")
 
 
-def logo_html(pal):
-    tone = pal.get("logo", "claro")
-    logo = img_data(f"brand/logo-{tone}.png")
+def logo_html(pal, nome=None):
+    # Logo só em texto, nas cores da paleta (brand/logo-paleta-<nome>.png, gerada por scripts/logo.py)
+    logo = img_data(f"brand/logo-paleta-{nome}.png") if nome else None
+    if not logo:
+        logo = img_data(f"brand/logo-{pal.get('logo', 'claro')}.png")
     if logo:
         return f'<img class="logo" src="{logo}">'
     c = pal["titulo"]
@@ -124,7 +126,7 @@ li{{display:flex;gap:{int(26*scale)}px;font-size:{int(34*scale)}px;line-height:1
 .sign{{font-size:{int(20*scale)}px;letter-spacing:4px;font-weight:500;opacity:.85}}
 .swipe{{font-size:{int(24*scale)}px;font-weight:700;letter-spacing:2px}}
 </style></head><body><div class="wrap">{overlay}
-<div class="top">{logo_html(pal)}{counter}</div>
+<div class="top">{logo_html(pal, s.get("paleta", "marinho"))}{counter}</div>
 <div class="mid">{kicker}{title}{sub}{body}</div>
 <div class="bot">{sign}{swipe}</div>
 </div></body></html>"""
