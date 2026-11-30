@@ -1,0 +1,67 @@
+{
+  "titulo_interno": "Ter 1/12 · Instagram · Carrossel NR-1",
+  "data": "2026-12-01",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "legenda_instagram": "A NR-1 colocou a saúde mental dentro da gestão de riscos das empresas. E uma parte importante desses riscos nasce no dia a dia da liderança.\n\nArraste e veja 4 deles. Qual é o mais comum onde você trabalha?\n\nDesenvolver líderes é prevenção. Palestras e treinamentos para lideranças: fale com o IPD pelo link na bio.\n\n#NR1 #SaúdeMentalNoTrabalho #Liderança",
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "petroleo",
+      "foto": "fotos/plateia-costas-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "NR-1 · SAÚDE MENTAL",
+      "titulo": "4 riscos psicossociais que *nascem na liderança*",
+      "subtitulo": "Para RH e gestores de todas as áreas",
+      "tamanho": 76
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "CONTEXTO",
+      "titulo": "A NR-1 colocou a saúde mental na *gestão de riscos*",
+      "texto": "Os riscos psicossociais passaram a fazer parte do gerenciamento de riscos das empresas. E uma parte importante deles nasce no dia a dia de quem lidera.",
+      "tamanho": 62
+    },
+    {
+      "layout": "numero",
+      "paleta": "petroleo",
+      "numero": "01",
+      "texto": "Meta que muda toda semana *sem explicação*.",
+      "fonte": "Gera insegurança e a sensação de esforço jogado fora."
+    },
+    {
+      "layout": "numero",
+      "paleta": "claro",
+      "numero": "02",
+      "texto": "Cobrança feita *em público*.",
+      "fonte": "Expõe a pessoa e ensina o time a esconder problemas."
+    },
+    {
+      "layout": "numero",
+      "paleta": "petroleo",
+      "numero": "03",
+      "texto": "Conflito que o gestor *prefere não ver*.",
+      "fonte": "O desgaste cresce em silêncio até virar afastamento ou saída."
+    },
+    {
+      "layout": "numero",
+      "paleta": "claro",
+      "numero": "04",
+      "texto": "Ninguém sabe direito o que é *responsabilidade de quem*.",
+      "fonte": "Papéis confusos geram retrabalho, atrito e sobrecarga."
+    },
+    {
+      "layout": "cta",
+      "paleta": "petroleo",
+      "titulo": "Desenvolver líderes é *prevenção*.",
+      "subtitulo": "Palestras e treinamentos de liderança, comunicação e inteligência emocional são uma ação concreta no plano da NR-1.",
+      "botao": "Fale com o IPD",
+      "contato": "Link na bio · WhatsApp 21 97460-4061",
+      "tamanho": 66
+    }
+  ]
+}

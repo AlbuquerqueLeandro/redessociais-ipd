@@ -1,0 +1,21 @@
+{
+  "titulo_interno": "Seg 30/11 · LinkedIn · Imagem",
+  "data": "2026-11-30",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/palestra-maos-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "LIDERANÇA",
+      "titulo": "Promovido a líder.\n*Preparado* para liderar?",
+      "tamanho": 78
+    }
+  ],
+  "texto_linkedin": "Segunda-feira, 8h. O novo coordenador chega antes de todo mundo e resolve sozinho os três problemas que o time deveria resolver.\n\nNa sexta, ele está exausto e o time está parado, esperando por ele.\n\nIsso acontece na logística, no financeiro, na produção e no comercial. O melhor técnico vira líder e continua fazendo o que sabe fazer bem: o trabalho, e não a liderança.\n\nNinguém ensinou que agora o resultado dele é o que o time entrega sem ele.\n\nQuem na sua empresa foi promovido em 2026 e ainda não foi preparado para liderar?\n\n#Liderança #DesenvolvimentoDeLíderes #GestaoDePessoas"
+}

@@ -1,0 +1,24 @@
+{
+  "titulo_interno": "Sex 4/12 · Instagram · Post único Agenda 2027",
+  "data": "2026-12-04",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "legenda_instagram": "Agenda 2027 aberta.\n\nPalestras (60 a 90 min) e treinamentos para lideranças e equipes de todas as áreas:\n• Liderança e autoliderança\n• Saúde mental e relações de trabalho, como ação de prevenção no plano da NR-1\n• Inteligência emocional e gestão de conflitos\n• Neurovendas para times comerciais\n\nAs datas de janeiro a março estão abertas. Agende uma conversa de 30 minutos pelo link na bio.\n\n#TreinamentoCorporativo #Palestras #Liderança",
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "cta",
+      "paleta": "marinho",
+      "foto": "fotos/estudio-em-pe-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "AGENDA 2027",
+      "titulo": "Agenda 2027 *aberta*",
+      "subtitulo": "Palestras e treinamentos para líderes e times de todas as áreas",
+      "botao": "Agende 30 minutos",
+      "contato": "Link na bio · WhatsApp 21 97460-4061",
+      "tamanho": 84
+    }
+  ]
+}

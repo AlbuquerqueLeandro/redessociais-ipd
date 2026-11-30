@@ -1,0 +1,19 @@
+{
+  "titulo_interno": "Dom 6/12 · LinkedIn · Imagem pergunta",
+  "data": "2026-12-06",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "ciano",
+      "kicker": "PERGUNTA DA SEMANA",
+      "titulo": "Qual comportamento de um líder mais *desgasta* um time?",
+      "tamanho": 82
+    }
+  ],
+  "texto_linkedin": "Pergunta para quem lidera, em qualquer área:\n\nQual comportamento de um líder mais desgasta um time?\n\nVamos reunir as respostas e trazer a leitura do comportamento humano sobre as mais citadas.\n\n#Liderança #GestaoDePessoas #ComportamentoHumano"
+}

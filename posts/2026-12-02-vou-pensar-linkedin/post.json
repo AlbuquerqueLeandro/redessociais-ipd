@@ -1,0 +1,22 @@
+{
+  "titulo_interno": "Qua 2/12 · LinkedIn · Imagem neurovendas",
+  "data": "2026-12-02",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/palestra-aponta-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "NEUROVENDAS",
+      "titulo": "“Vou pensar e te retorno.”",
+      "subtitulo": "Quase nunca é *preço*. É *risco*.",
+      "tamanho": 80
+    }
+  ],
+  "texto_linkedin": "\"Vou pensar e te retorno.\"\n\nA maioria dos vendedores ouve objeção de preço. Quase nunca é.\n\nO cérebro do comprador pesa mais o risco de errar do que o ganho de acertar. Quando ele adia, está se protegendo.\n\nDesconto não resolve isso. Reduzir o risco percebido resolve: prova, clareza do próximo passo, alguém que já fez igual.\n\n#Neurovendas #VendasB2B #ComportamentoHumano"
+}

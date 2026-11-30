@@ -1,0 +1,23 @@
+{
+  "titulo_interno": "Sex 4/12 · Instagram · Story Agenda 2027 (sticker de link para o Calendly)",
+  "data": "2026-12-04",
+  "formato": "story",
+  "canais": [
+    "instagram-story"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "cta",
+      "paleta": "marinho",
+      "foto": "fotos/estudio-em-pe-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "AGENDA 2027",
+      "titulo": "Agenda 2027 *aberta*",
+      "subtitulo": "Palestras e treinamentos para líderes e times de todas as áreas",
+      "botao": "Agende 30 minutos",
+      "contato": "Toque no link e agende",
+      "tamanho": 92
+    }
+  ]
+}

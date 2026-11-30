@@ -1,0 +1,21 @@
+{
+  "titulo_interno": "Sáb 5/12 · LinkedIn · Imagem autoliderança",
+  "data": "2026-12-05",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "grafite",
+      "foto": "fotos/estudio-sentado-calma-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "AUTOLIDERANÇA",
+      "titulo": "Quem perde a calma *perde a posição*.",
+      "tamanho": 82
+    }
+  ],
+  "texto_linkedin": "No jiu-jitsu, quem perde a calma perde a posição. Não importa a força.\n\nNo trabalho é igual. O líder ansioso fala demais, decide rápido demais e confunde pressão com condução.\n\nTécnica se aprende em semanas. Controle emocional sob pressão se treina a vida toda.\n\n#Autoliderança #InteligênciaEmocional #Liderança"
+}

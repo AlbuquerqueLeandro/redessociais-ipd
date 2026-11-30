@@ -66,8 +66,13 @@ def slide_html(s, idx, total, w, h):
     if lay == "foto" or s.get("foto"):
         ph = img_data(s.get("foto", ""))
         if ph:
-            bg = f"url({ph}) center/cover"
-            overlay = f'<div class="ov" style="background:linear-gradient(180deg,{pal["fundo"]}33 0%,{pal["fundo"]}cc 55%,{pal["fundo"]}f2 100%)"></div>'
+            # foto abaixo da faixa da logo (a logo fica sempre sobre a cor sólida da paleta)
+            top = int(s.get("foto_topo", 150) * w / 1080)
+            pos = s.get("foto_pos", "center 15%")
+            f = pal["fundo"]
+            overlay = (f'<div class="ph" style="top:{top}px;background:url({ph}) {pos}/cover no-repeat"></div>'
+                       f'<div class="ov" style="top:{top}px;background:linear-gradient(180deg,{f} 0%,{f}00 14%,{f}22 38%,{f}d9 66%,{f}f5 100%)"></div>')
+            bg = f
     kicker = f'<div class="kicker" style="color:{a}">{html.escape(s.get("kicker",""))}</div>' if s.get("kicker") else ""
     title = f'<h1 style="color:{pal["titulo"]}">{rich(s.get("titulo",""), a)}</h1>' if s.get("titulo") else ""
     sub = f'<p class="sub" style="color:{pal["texto"]}">{rich(s.get("subtitulo",""), a)}</p>' if s.get("subtitulo") else ""
@@ -87,7 +92,7 @@ def slide_html(s, idx, total, w, h):
                 f'<p class="contato" style="color:{pal["texto"]}">{rich(s.get("contato",""), a)}</p>')
     elif lay == "numero":
         body = (f'<div class="big" style="color:{a}">{html.escape(s.get("numero",""))}</div>'
-                f'<p class="txt" style="color:{pal["texto"]}">{rich(s.get("texto",""), a)}</p>'
+                f'<p class="destaque" style="color:{pal["titulo"]}">{rich(s.get("texto",""), a)}</p>'
                 f'<p class="fonte" style="color:{pal["texto"]}">{html.escape(s.get("fonte",""))}</p>')
     counter = f'<div class="count" style="color:{pal["texto"]}">{idx}/{total}</div>' if total > 1 else ""
     swipe = (f'<div class="swipe" style="color:{a}">arraste →</div>' if (total > 1 and idx == 1) else "")
@@ -99,7 +104,7 @@ def slide_html(s, idx, total, w, h):
 *{{margin:0;padding:0;box-sizing:border-box}}
 body{{width:{w}px;height:{h}px;font-family:Poppins,sans-serif;overflow:hidden}}
 .wrap{{position:relative;width:100%;height:100%;background:{bg};padding:{int(90*scale)}px {int(90*scale)}px;display:flex;flex-direction:column}}
-.ov{{position:absolute;inset:0}}
+.ph,.ov{{position:absolute;left:0;right:0;bottom:0}}
 .top,.mid,.bot{{position:relative;z-index:2}}
 .top{{display:flex;justify-content:space-between;align-items:center}}
 .logo{{height:{int(70*scale)}px}}
@@ -107,21 +112,23 @@ body{{width:{w}px;height:{h}px;font-family:Poppins,sans-serif;overflow:hidden}}
 .logotxt b{{font-size:{int(46*scale)}px;font-weight:700;letter-spacing:1px}}
 .logotxt small{{display:block;font-size:{int(13*scale)}px;letter-spacing:3px;opacity:.75;margin-top:4px}}
 .count{{font-size:{int(24*scale)}px;font-weight:500;opacity:.8}}
-.mid{{flex:1;display:flex;flex-direction:column;justify-content:{valign};padding-top:{int(60*scale)}px}}
-.kicker{{font-size:{int(26*scale)}px;font-weight:700;letter-spacing:6px;margin-bottom:{int(26*scale)}px}}
-h1{{font-size:{int(s.get('tamanho',74)*scale)}px;line-height:1.12;font-weight:700;letter-spacing:-.5px}}
-.sub{{font-size:{int(34*scale)}px;line-height:1.45;font-weight:500;margin-top:{int(36*scale)}px}}
-.txt{{font-size:{int(36*scale)}px;line-height:1.5;font-weight:400;margin-top:{int(36*scale)}px}}
+.mid{{flex:1;display:flex;flex-direction:column;justify-content:{valign};padding-top:{int(60*scale)}px;padding-bottom:{int(60*scale)}px}}
+.kicker{{font-size:{int(26*scale)}px;font-weight:700;letter-spacing:6px;margin-bottom:{int(30*scale)}px;display:flex;align-items:center;gap:{int(18*scale)}px}}
+.kicker::before{{content:'';display:block;width:{int(56*scale)}px;height:{int(5*scale)}px;background:currentColor;border-radius:3px}}
+h1{{font-size:{int(s.get('tamanho',86)*scale)}px;line-height:1.12;font-weight:700;letter-spacing:-.5px}}
+.sub{{font-size:{int(38*scale)}px;line-height:1.45;font-weight:500;margin-top:{int(36*scale)}px}}
+.txt{{font-size:{int(41*scale)}px;line-height:1.5;font-weight:400;margin-top:{int(36*scale)}px}}
 ul{{list-style:none;margin-top:{int(44*scale)}px}}
-li{{display:flex;gap:{int(26*scale)}px;font-size:{int(34*scale)}px;line-height:1.4;margin-bottom:{int(30*scale)}px;font-weight:500}}
+li{{display:flex;gap:{int(26*scale)}px;font-size:{int(42*scale)}px;line-height:1.35;margin-bottom:{int(40*scale)}px;font-weight:500}}
 .n{{font-weight:700;min-width:{int(60*scale)}px}}
 .q{{font-size:{int(200*scale)}px;line-height:.6;font-weight:700}}
 .quote{{font-size:{int(52*scale)}px;line-height:1.3;font-weight:700;margin-top:{int(20*scale)}px}}
 .autor{{font-size:{int(28*scale)}px;margin-top:{int(40*scale)}px;font-weight:500}}
-.btn{{display:inline-block;align-self:flex-start;margin-top:{int(50*scale)}px;padding:{int(26*scale)}px {int(48*scale)}px;border-radius:{int(12*scale)}px;font-size:{int(32*scale)}px;font-weight:700}}
-.contato{{font-size:{int(30*scale)}px;line-height:1.6;margin-top:{int(36*scale)}px}}
-.big{{font-size:{int(190*scale)}px;font-weight:700;line-height:1}}
-.fonte{{font-size:{int(22*scale)}px;margin-top:{int(30*scale)}px;opacity:.7}}
+.btn{{display:inline-block;align-self:flex-start;margin-top:{int(50*scale)}px;padding:{int(28*scale)}px {int(56*scale)}px;border-radius:{int(12*scale)}px;font-size:{int(36*scale)}px;font-weight:700}}
+.contato{{font-size:{int(32*scale)}px;line-height:1.6;margin-top:{int(36*scale)}px}}
+.big{{font-size:{int(230*scale)}px;font-weight:700;line-height:1}}
+.fonte{{font-size:{int(32*scale)}px;line-height:1.45;margin-top:{int(34*scale)}px;opacity:.85}}
+.destaque{{font-size:{int(64*scale)}px;line-height:1.18;font-weight:700;margin-top:{int(20*scale)}px;letter-spacing:-.5px}}
 .bot{{display:flex;justify-content:space-between;align-items:flex-end}}
 .sign{{font-size:{int(20*scale)}px;letter-spacing:4px;font-weight:500;opacity:.85}}
 .swipe{{font-size:{int(24*scale)}px;font-weight:700;letter-spacing:2px}}

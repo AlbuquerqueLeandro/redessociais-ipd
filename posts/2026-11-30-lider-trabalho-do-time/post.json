@@ -1,0 +1,67 @@
+{
+  "titulo_interno": "Seg 30/11 · Instagram · Carrossel liderança",
+  "data": "2026-11-30",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "legenda_instagram": "Segunda, 8h. O novo coordenador chega antes de todo mundo e resolve sozinho o que o time deveria resolver. Na sexta, ele está exausto e o time está parado.\n\nO melhor técnico vira líder e ninguém ensina que, agora, o resultado dele é o que o time entrega sem ele.\n\nVocê conhece alguém nessa situação? Arraste para ver os sinais.\n\n#Liderança #DesenvolvimentoDeLíderes #GestaoDePessoas",
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/palestra-gesto-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "LIDERANÇA",
+      "titulo": "O líder que ainda faz o *trabalho do time*",
+      "tamanho": 80
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "A CENA",
+      "titulo": "Segunda, 8h.",
+      "texto": "O novo coordenador chega antes de todo mundo e resolve sozinho os três problemas que o time deveria resolver.\n\nNa sexta, ele está *exausto*. E o time está parado, esperando por ele."
+    },
+    {
+      "layout": "texto",
+      "paleta": "marinho",
+      "kicker": "POR QUE ACONTECE",
+      "titulo": "O melhor técnico *vira líder*",
+      "texto": "E continua fazendo o que sabe fazer bem: o trabalho. Ninguém ensinou que, a partir dali, o resultado dele é o que o time *entrega sem ele*."
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "O CUSTO",
+      "titulo": "O time *para de pensar*",
+      "texto": "Quem tinha iniciativa passa a esperar. As decisões se acumulam na mesa do líder. Ele vira o gargalo e se desgasta. Acontece na logística, no financeiro, na produção e no comercial."
+    },
+    {
+      "layout": "lista",
+      "paleta": "marinho",
+      "titulo": "3 sinais de que isso está acontecendo",
+      "itens": [
+        "Tudo precisa passar pela *mesa dele*",
+        "O time espera em vez de *decidir*",
+        "Ele não tem tempo para *desenvolver* ninguém"
+      ]
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "O QUE MUDA",
+      "titulo": "Trocar a pergunta",
+      "texto": "De *“como eu resolvo isso?”*\npara *“como o time resolve isso sem mim?”*\n\nIsso se aprende. E se treina."
+    },
+    {
+      "layout": "cta",
+      "paleta": "marinho",
+      "titulo": "Promoveu alguém a líder em 2026? *Prepare essa pessoa para liderar.*",
+      "tamanho": 60,
+      "botao": "Fale com o IPD",
+      "contato": "Palestras e treinamentos para lideranças\nLink na bio · WhatsApp 21 97460-4061"
+    }
+  ]
+}

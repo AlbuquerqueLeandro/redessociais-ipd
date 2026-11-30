@@ -1,0 +1,34 @@
+{
+  "titulo_interno": "Dom 6/12 · Instagram · Carrossel pergunta",
+  "data": "2026-12-06",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "legenda_instagram": "Pergunta para quem lidera, em qualquer área:\n\nQual comportamento de um líder mais desgasta um time?\n\nResponda aqui nos comentários. Vamos reunir as respostas e trazer a leitura do comportamento humano sobre as mais citadas.\n\n#Liderança #GestaoDePessoas #ComportamentoHumano",
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "ciano",
+      "kicker": "PERGUNTA DA SEMANA",
+      "titulo": "Qual comportamento de um líder mais *desgasta* um time?",
+      "tamanho": 82
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "RESPONDA NOS COMENTÁRIOS",
+      "titulo": "Vale para *qualquer área*",
+      "texto": "Operação, financeiro, RH, produção, comercial.\n\nVamos reunir as respostas e trazer a leitura do comportamento humano sobre as mais citadas."
+    },
+    {
+      "layout": "cta",
+      "paleta": "marinho",
+      "titulo": "Liderança se *desenvolve*.",
+      "botao": "Fale com o IPD",
+      "contato": "Palestras e treinamentos · Link na bio",
+      "tamanho": 72
+    }
+  ]
+}
