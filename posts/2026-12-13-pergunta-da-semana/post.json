@@ -1,0 +1,26 @@
+{
+  "titulo_interno": "Dom 13/12 · Instagram · Pergunta da semana",
+  "data": "2026-12-13",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "ciano",
+      "kicker": "PERGUNTA DA SEMANA",
+      "titulo": "Qual foi o maior aprendizado de liderança que *2026* te deu?",
+      "tamanho": 82
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "RESPONDA NOS COMENTÁRIOS",
+      "titulo": "Em uma frase *já vale*",
+      "texto": "Pode ser algo que deu certo, um erro que ensinou ou uma conversa difícil.\n\nVamos reunir as respostas e compartilhar as que mais se repetirem."
+    }
+  ],
+  "legenda_instagram": "Pergunta da semana, para quem lidera em qualquer área:\n\nQual foi o maior aprendizado de liderança que 2026 te deu?\n\nEm uma frase já vale. Responda aqui nos comentários.\n\n#Liderança #Autoliderança #GestaoDePessoas"
+}

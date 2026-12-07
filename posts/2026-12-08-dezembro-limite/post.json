@@ -1,0 +1,66 @@
+{
+  "titulo_interno": "Ter 8/12 · Instagram · Carrossel saúde mental em dezembro",
+  "data": "2026-12-08",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "petroleo",
+      "foto": "fotos/plateia-costas-02.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "SAÚDE MENTAL NO TRABALHO",
+      "titulo": "Dezembro: o mês em que *o time chega no limite*",
+      "tamanho": 78
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "O CENÁRIO",
+      "titulo": "Fechamento, metas e *pouco tempo*",
+      "texto": "Dezembro junta fechamento de ano, metas atrasadas, férias da equipe e compromissos pessoais.\n\nA pressão sobe para todo mundo ao mesmo tempo."
+    },
+    {
+      "layout": "lista",
+      "paleta": "petroleo",
+      "titulo": "Sinais que o líder *precisa enxergar*",
+      "itens": [
+        "Irritação e conflito por *coisas pequenas*",
+        "Erros simples em quem *raramente erra*",
+        "*Silêncio* e isolamento nas reuniões",
+        "Mensagens respondidas *de madrugada*"
+      ]
+    },
+    {
+      "layout": "lista",
+      "paleta": "claro",
+      "titulo": "O que o líder *pode fazer* esta semana",
+      "itens": [
+        "Cortar o que *não é prioridade* até o fim do ano",
+        "Fazer uma *conversa individual* de 15 minutos",
+        "Reconhecer o *esforço*, não só o resultado",
+        "Não mandar mensagem *fora do horário*"
+      ]
+    },
+    {
+      "layout": "texto",
+      "paleta": "petroleo",
+      "kicker": "NR-1",
+      "titulo": "Prevenção começa *na rotina do líder*",
+      "texto": "A NR-1 colocou os riscos psicossociais na gestão de riscos das empresas. Muitos deles se previnem com atitudes simples de quem lidera, todos os dias."
+    },
+    {
+      "layout": "cta",
+      "paleta": "petroleo",
+      "titulo": "Desenvolver líderes *é prevenção*.",
+      "subtitulo": "Palestras e treinamentos de liderança, comunicação e inteligência emocional.",
+      "botao": "Fale com o IPD",
+      "contato": "Link na bio · WhatsApp 21 97460-4061",
+      "tamanho": 70
+    }
+  ],
+  "legenda_instagram": "Dezembro junta fechamento, metas e cansaço acumulado. É o mês em que muita equipe chega no limite, e o líder é quem tem mais condições de perceber antes.\n\nArraste e veja os sinais e o que dá para fazer ainda esta semana.\n\nMarque um líder que precisa ver isso.\n\n#SaúdeMentalNoTrabalho #NR1 #Liderança"
+}

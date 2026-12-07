@@ -1,0 +1,23 @@
+{
+  "titulo_interno": "Seg 7/12 · LinkedIn · Imagem feedback",
+  "data": "2026-12-07",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/palestra-dedo-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "LIDERANÇA",
+      "titulo": "Feedback só quando dá errado\n*não é feedback.*",
+      "subtitulo": "É bronca.",
+      "tamanho": 78
+    }
+  ],
+  "texto_linkedin": "Feedback só quando dá errado não é feedback. É bronca.\n\nQuando o acerto passa em silêncio e o erro vira reunião, o time aprende duas coisas: a se defender antes de ouvir e a esconder o problema até ele ficar grande.\n\nUm roteiro simples, inspirado no modelo SBI do Center for Creative Leadership:\n\n1. Situação: quando e onde aconteceu\n2. Comportamento: o que a pessoa fez, sem rótulo\n3. Impacto: o efeito no time, no cliente ou no resultado\n4. Próximo passo: o que manter ou o que mudar\n\nE vale também para o acerto. \"Bom trabalho\" não ensina nada. Reconhecimento específico ensina o que repetir.\n\nNa sua empresa, os líderes dão mais feedback de correção ou de reconhecimento?\n\n#Liderança #Feedback #GestaoDePessoas",
+  "adiado_para": "semana 3"
+}

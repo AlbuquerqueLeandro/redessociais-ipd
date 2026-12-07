@@ -1,0 +1,50 @@
+{
+  "titulo_interno": "Sáb 12/12 · Instagram · Carrossel autoliderança",
+  "data": "2026-12-12",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "petroleo",
+      "foto": "fotos/estudio-sentado-02.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "AUTOLIDERANÇA",
+      "titulo": "3 perguntas para *fechar 2026*",
+      "tamanho": 88
+    },
+    {
+      "layout": "numero",
+      "paleta": "claro",
+      "numero": "01",
+      "texto": "Qual comportamento meu *mais ajudou* meus resultados?",
+      "fonte": "Repita de propósito em 2027."
+    },
+    {
+      "layout": "numero",
+      "paleta": "petroleo",
+      "numero": "02",
+      "texto": "Qual comportamento meu *mais atrapalhou*?",
+      "fonte": "Seja específico: quando, com quem, em que situação."
+    },
+    {
+      "layout": "numero",
+      "paleta": "claro",
+      "numero": "03",
+      "texto": "O que vou fazer *diferente* na primeira semana de janeiro?",
+      "fonte": "Uma ação pequena e concreta vale mais do que dez metas."
+    },
+    {
+      "layout": "cta",
+      "paleta": "petroleo",
+      "titulo": "Inteligência prepara. *Comportamento decide.*",
+      "botao": "Salve e responda",
+      "contato": "IPD Treinamento e Desenvolvimento",
+      "tamanho": 70
+    }
+  ],
+  "legenda_instagram": "Antes de escrever as metas de 2027, vale olhar para 2026 pelo comportamento, não só pelo resultado.\n\nArraste, salve e responda com calma neste fim de semana.\n\n#Autoliderança #DesenvolvimentoPessoal #Liderança"
+}

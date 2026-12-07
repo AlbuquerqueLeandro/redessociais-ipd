@@ -70,8 +70,13 @@ def slide_html(s, idx, total, w, h):
             top = int(s.get("foto_topo", 150) * w / 1080)
             pos = s.get("foto_pos", "center 15%")
             f = pal["fundo"]
-            overlay = (f'<div class="ph" style="top:{top}px;background:url({ph}) {pos}/cover no-repeat"></div>'
-                       f'<div class="ov" style="top:{top}px;background:linear-gradient(180deg,{f} 0%,{f}00 14%,{f}22 38%,{f}d9 66%,{f}f5 100%)"></div>')
+            # foto_altura (opcional): a foto ocupa só uma faixa e o texto fica abaixo, sobre a cor sólida
+            alt = s.get("foto_altura")
+            bot = f"bottom:{h - top - int(alt * w / 1080)}px;" if alt else ""
+            grad = (f"linear-gradient(180deg,{f} 0%,{f}00 12%,{f}00 70%,{f} 100%)" if alt else
+                    f"linear-gradient(180deg,{f} 0%,{f}00 14%,{f}22 38%,{f}d9 66%,{f}f5 100%)")
+            overlay = (f'<div class="ph" style="top:{top}px;{bot}background:url({ph}) {pos}/cover no-repeat"></div>'
+                       f'<div class="ov" style="top:{top}px;{bot}background:{grad}"></div>')
             bg = f
     kicker = f'<div class="kicker" style="color:{a}">{html.escape(s.get("kicker",""))}</div>' if s.get("kicker") else ""
     title = f'<h1 style="color:{pal["titulo"]}">{rich(s.get("titulo",""), a)}</h1>' if s.get("titulo") else ""

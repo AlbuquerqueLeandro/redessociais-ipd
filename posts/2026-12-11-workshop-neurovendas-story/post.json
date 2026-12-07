@@ -1,0 +1,23 @@
+{
+  "titulo_interno": "Sex 11/12 · Instagram · Story workshop (sticker de link)",
+  "data": "2026-12-11",
+  "formato": "story",
+  "canais": [
+    "instagram-story"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "cta",
+      "paleta": "marinho",
+      "foto": "fotos/palestra-explica-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "WORKSHOP · 16/01/2027",
+      "titulo": "Neurovendas: *A Ciência de Vender Mais*",
+      "subtitulo": "Com Leandro Albuquerque e Jordânia Gonzaga",
+      "botao": "R$ 97 · primeiros 30 ingressos",
+      "contato": "9h às 13h · Freguesia, Jacarepaguá (RJ)\nToque no link e garanta sua vaga",
+      "tamanho": 80
+    }
+  ]
+}

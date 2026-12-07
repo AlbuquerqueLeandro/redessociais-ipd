@@ -1,0 +1,65 @@
+{
+  "titulo_interno": "Qui 10/12 · Instagram · Carrossel bastidores",
+  "data": "2026-12-10",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/bastidores-antes-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "BASTIDORES",
+      "titulo": "Como é uma palestra *do IPD*",
+      "tamanho": 84
+    },
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/bastidores-conversa-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "ANTES",
+      "titulo": "Entender o momento do time *antes de subir no palco*",
+      "tamanho": 66
+    },
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/bastidores-durante-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "DURANTE",
+      "titulo": "Conteúdo aplicado *à rotina real* da empresa",
+      "tamanho": 66
+    },
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/bastidores-durante-02.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "DURANTE",
+      "titulo": "Exemplos, perguntas e *participação*",
+      "tamanho": 66
+    },
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/bastidores-turma-01.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "DEPOIS",
+      "titulo": "O que fica é *o comportamento na segunda-feira*",
+      "tamanho": 66
+    },
+    {
+      "layout": "cta",
+      "paleta": "claro",
+      "titulo": "Quer uma palestra assim *na sua empresa*?",
+      "botao": "Fale com o IPD",
+      "contato": "Link na bio · WhatsApp 21 97460-4061",
+      "tamanho": 70
+    }
+  ],
+  "legenda_instagram": "Uma palestra do IPD não começa quando o Leandro sobe no palco.\n\nAntes, entendemos o momento do time. Durante, o conteúdo é aplicado à rotina real da empresa, com exemplos e participação. Depois, o que importa é o comportamento na segunda-feira.\n\nQuer levar uma palestra assim para a sua empresa? Link na bio.\n\n#Palestras #TreinamentoCorporativo #Liderança"
+}

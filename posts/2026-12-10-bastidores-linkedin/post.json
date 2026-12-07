@@ -1,0 +1,21 @@
+{
+  "titulo_interno": "Qui 10/12 · LinkedIn · Imagem bastidores",
+  "data": "2026-12-10",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/bastidores-durante-02.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "BASTIDORES",
+      "titulo": "Uma palestra não começa *quando o palestrante sobe no palco*.",
+      "tamanho": 70
+    }
+  ],
+  "texto_linkedin": "Uma palestra não começa quando o palestrante sobe no palco.\n\nNo IPD, o trabalho começa antes: entender o momento do time, o que está travando e o que a empresa espera ver mudar.\n\nDurante, o conteúdo é aplicado à rotina real, com exemplos do dia a dia de quem está na sala.\n\nE o resultado que importa aparece depois: no comportamento da segunda-feira, quando o líder volta para a rotina.\n\nO que a sua empresa espera de uma palestra: inspiração para o dia ou mudança na rotina?\n\n#Palestras #TreinamentoCorporativo #Liderança"
+}

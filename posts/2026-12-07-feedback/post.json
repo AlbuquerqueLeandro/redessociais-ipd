@@ -1,0 +1,68 @@
+{
+  "titulo_interno": "Seg 7/12 · Instagram · Carrossel feedback",
+  "data": "2026-12-07",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/palestra-maos-02.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "LIDERANÇA",
+      "titulo": "Feedback só quando dá errado *não é feedback*.",
+      "tamanho": 80
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "O PADRÃO",
+      "titulo": "O time só escuta o líder *quando erra*",
+      "texto": "O acerto passa em silêncio. O erro vira reunião.\n\nEm pouco tempo, a palavra “feedback” passa a significar bronca, e as pessoas se defendem antes de ouvir."
+    },
+    {
+      "layout": "texto",
+      "paleta": "marinho",
+      "kicker": "O CUSTO",
+      "titulo": "Quem só é corrigido no erro *aprende a esconder o erro*",
+      "texto": "E o líder fica sabendo dos problemas tarde demais, quando eles já custaram caro."
+    },
+    {
+      "layout": "lista",
+      "paleta": "claro",
+      "titulo": "Um roteiro simples, *em 4 passos*",
+      "itens": [
+        "*Situação:* quando e onde aconteceu",
+        "*Comportamento:* o que a pessoa fez, sem rótulo",
+        "*Impacto:* o efeito no time, no cliente ou no resultado",
+        "*Próximo passo:* o que manter ou o que mudar"
+      ]
+    },
+    {
+      "layout": "texto",
+      "paleta": "marinho",
+      "kicker": "NA PRÁTICA",
+      "titulo": "Troque o rótulo *pelo fato*",
+      "texto": "Em vez de “você é desorganizado”:\n\n*“Na reunião de ontem, o relatório chegou sem os números de outubro e o cliente precisou esperar. Na próxima, envie até as 17h do dia anterior.”*"
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "E QUANDO ACERTA?",
+      "titulo": "Use o mesmo roteiro *para reconhecer*",
+      "texto": "Reconhecimento específico ensina o que repetir.\n\n“Bom trabalho” não ensina nada."
+    },
+    {
+      "layout": "cta",
+      "paleta": "marinho",
+      "titulo": "Feedback é uma competência. *E se treina.*",
+      "tamanho": 68,
+      "botao": "Fale com o IPD",
+      "contato": "Palestras e treinamentos para lideranças\nLink na bio · WhatsApp 21 97460-4061"
+    }
+  ],
+  "legenda_instagram": "Se o seu time só ouve você quando algo dá errado, a palavra “feedback” virou sinônimo de bronca.\n\nArraste e veja um roteiro de 4 passos (inspirado no modelo SBI, do Center for Creative Leadership) para corrigir sem rotular e para reconhecer de um jeito que ensina.\n\nSalve para usar na próxima conversa com o seu time.\n\n#Liderança #Feedback #GestaoDePessoas"
+}

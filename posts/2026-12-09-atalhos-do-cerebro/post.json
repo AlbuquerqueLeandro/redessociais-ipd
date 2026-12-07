@@ -1,0 +1,59 @@
+{
+  "titulo_interno": "Qua 9/12 · Instagram · Carrossel neurovendas + workshop",
+  "data": "2026-12-09",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "grafite",
+      "foto": "fotos/palestra-maos-03.jpg",
+      "alinhamento": "flex-end",
+      "kicker": "NEUROVENDAS",
+      "titulo": "3 atalhos do cérebro que *decidem a compra*",
+      "tamanho": 80
+    },
+    {
+      "layout": "texto",
+      "paleta": "claro",
+      "kicker": "ANTES DE TUDO",
+      "titulo": "O cliente não decide *só pela razão*",
+      "texto": "O cérebro usa atalhos para decidir rápido e com menos esforço.\n\nQuem vende sem conhecer esses atalhos trabalha contra eles."
+    },
+    {
+      "layout": "numero",
+      "paleta": "grafite",
+      "numero": "01",
+      "texto": "Aversão *à perda*",
+      "fonte": "Perder pesa mais do que ganhar. Mostre o que o cliente deixa de perder, não só o que ele ganha."
+    },
+    {
+      "layout": "numero",
+      "paleta": "claro",
+      "numero": "02",
+      "texto": "Prova *social*",
+      "fonte": "Na dúvida, seguimos quem já decidiu. Casos e depoimentos reduzem o risco percebido."
+    },
+    {
+      "layout": "numero",
+      "paleta": "grafite",
+      "numero": "03",
+      "texto": "*Ancoragem*",
+      "fonte": "A primeira referência de valor molda o resto da conversa. Cuidado com o primeiro número que você fala."
+    },
+    {
+      "layout": "cta",
+      "paleta": "grafite",
+      "kicker": "WORKSHOP PRESENCIAL",
+      "titulo": "Neurovendas: *A Ciência de Vender Mais*",
+      "subtitulo": "16/01/2027 · 9h às 13h\nFreguesia, Jacarepaguá (RJ)",
+      "botao": "Garanta sua vaga",
+      "contato": "Turma de estreia: R$ 97 para os primeiros 30 ingressos\nLink na bio",
+      "tamanho": 72
+    }
+  ],
+  "legenda_instagram": "O cliente não decide só pela razão. O cérebro usa atalhos, e quem vende sem conhecer esses atalhos trabalha contra eles.\n\nArraste e veja 3 deles.\n\nQuer aprender a aplicar isso na prática? Workshop presencial Neurovendas: A Ciência de Vender Mais, com Leandro Albuquerque e Jordânia Gonzaga. 16/01/2027, das 9h às 13h, na Freguesia (Jacarepaguá, RJ). Turma de estreia: R$ 97 para os primeiros 30 ingressos. Link na bio.\n\n#Neurovendas #Vendas #ComportamentoHumano"
+}
