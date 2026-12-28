@@ -1,0 +1,24 @@
+{
+  "titulo_interno": "Seg 28/12 · LinkedIn · Imagem palestra Vans",
+  "data": "2026-12-28",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/vans-turma-01.jpg",
+      "foto_altura": 680,
+      "foto_pos": "center 40%",
+      "alinhamento": "flex-end",
+      "kicker": "PALESTRA · VANS ASSESSORIA ADUANEIRA",
+      "titulo": "Motivação e *trabalho em equipe*",
+      "subtitulo": "Uma manhã com o time da Vans para fechar 2026",
+      "tamanho": 78
+    }
+  ],
+  "texto_linkedin": "Fechamos 2026 com uma manhã especial com o time da Vans Assessoria Aduaneira.\n\nO IPD conduziu uma palestra sobre motivação e trabalho em equipe, com dois pontos no centro da conversa:\n\n• O iceberg dos resultados: metas e conquistas são a parte visível. Embaixo estão a preparação, a disciplina e as decisões de cada dia.\n• As três necessidades psicológicas básicas, autonomia, competência e relacionamento, que ajudam a explicar por que algumas equipes se engajam e outras só cumprem tarefas.\n\nObrigado, Jackson Santos e todo o time da Vans, pela participação e pela energia.\n\nSua empresa quer começar 2027 com o time alinhado? Vamos conversar: https://calendly.com/leandro-institutopoderedirecao/30min\n\nInteligência prepara. Comportamento decide.\n\n#TrabalhoEmEquipe #Motivação #Liderança"
+}

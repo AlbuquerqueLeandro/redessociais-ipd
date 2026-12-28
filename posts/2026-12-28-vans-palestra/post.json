@@ -1,0 +1,62 @@
+{
+  "titulo_interno": "Seg 28/12 · Instagram · Carrossel palestra Vans",
+  "data": "2026-12-28",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/vans-turma-01.jpg",
+      "foto_altura": 600,
+      "foto_pos": "center 40%",
+      "alinhamento": "flex-end",
+      "kicker": "PALESTRA · VANS ASSESSORIA ADUANEIRA",
+      "titulo": "Motivação e *trabalho em equipe*",
+      "subtitulo": "Uma manhã com o time da Vans para fechar 2026",
+      "tamanho": 76
+    },
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/vans-iceberg-01.jpg",
+      "foto_pos": "center 30%",
+      "alinhamento": "flex-end",
+      "kicker": "O ICEBERG DOS RESULTADOS",
+      "titulo": "O que se vê são metas. *O que decide é o comportamento.*",
+      "tamanho": 64
+    },
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/vans-necessidades-01.jpg",
+      "foto_pos": "center 40%",
+      "alinhamento": "flex-end",
+      "kicker": "O QUE ENGAJA UM TIME",
+      "titulo": "Autonomia, competência e *relacionamento*",
+      "tamanho": 66
+    },
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/vans-iceberg-02.jpg",
+      "foto_pos": "center 40%",
+      "alinhamento": "flex-end",
+      "kicker": "NA PRÁTICA",
+      "titulo": "Preparação, disciplina e decisões *de cada dia*",
+      "tamanho": 66
+    },
+    {
+      "layout": "cta",
+      "paleta": "claro",
+      "titulo": "Quer levar essa palestra *para o seu time*?",
+      "botao": "Fale com o IPD",
+      "contato": "Link na bio · WhatsApp 21 97460-4061",
+      "tamanho": 70
+    }
+  ],
+  "legenda_instagram": "Fechamos 2026 com uma manhã especial com o time da Vans Assessoria Aduaneira.\n\nNa palestra sobre motivação e trabalho em equipe, falamos do iceberg dos resultados: metas e conquistas são a parte visível. Embaixo estão a preparação, a disciplina e as decisões de cada dia.\n\nE das três necessidades psicológicas que ajudam a explicar por que um time se engaja: autonomia, competência e relacionamento.\n\nObrigado, Jackson Santos e todo o time da Vans, pela participação e pela energia!\n\n#TrabalhoEmEquipe #Motivação #Liderança"
+}
