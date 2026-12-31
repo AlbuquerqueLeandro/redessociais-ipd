@@ -1,0 +1,24 @@
+{
+  "titulo_interno": "Qui 31/12 · Instagram · Ano Novo (8h30)",
+  "data": "2026-12-31",
+  "formato": "feed",
+  "canais": [
+    "instagram"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/estudio-sorriso-01.jpg",
+      "foto_altura": 620,
+      "foto_pos": "center 18%",
+      "alinhamento": "flex-end",
+      "kicker": "FELIZ 2027",
+      "titulo": "Metas mudam o calendário. *Comportamentos mudam a vida.*",
+      "subtitulo": "Um feliz Ano Novo da equipe IPD Treinamento e Desenvolvimento",
+      "tamanho": 70
+    }
+  ],
+  "legenda_instagram": "Amanhã começa 2027, e com ele chega a lista de metas.\n\nAntes de escrever a sua, um lembrete: metas mudam o calendário. Comportamentos mudam a vida.\n\nEscolha um comportamento pequeno para começar já na primeira semana: uma conversa adiada, um hábito novo, uma forma diferente de reagir sob pressão.\n\nObrigado a todos que estiveram com o IPD em 2026. Feliz Ano Novo!\n\nInteligência prepara. Comportamento decide.\n\n#FelizAnoNovo #2027 #Autoliderança"
+}

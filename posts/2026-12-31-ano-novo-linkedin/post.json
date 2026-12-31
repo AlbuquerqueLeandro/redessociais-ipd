@@ -1,0 +1,24 @@
+{
+  "titulo_interno": "Qui 31/12 · LinkedIn · Ano Novo (8h30)",
+  "data": "2026-12-31",
+  "formato": "linkedin",
+  "canais": [
+    "linkedin"
+  ],
+  "aprovado": true,
+  "slides": [
+    {
+      "layout": "capa",
+      "paleta": "marinho",
+      "foto": "fotos/estudio-sorriso-01.jpg",
+      "foto_altura": 700,
+      "foto_pos": "center 18%",
+      "alinhamento": "flex-end",
+      "kicker": "FELIZ 2027",
+      "titulo": "Metas mudam o calendário. *Comportamentos mudam a vida.*",
+      "subtitulo": "Um feliz Ano Novo da equipe IPD Treinamento e Desenvolvimento",
+      "tamanho": 70
+    }
+  ],
+  "texto_linkedin": "Amanhã começa 2027. E, junto com ele, chega a lista de metas.\n\nAntes de escrever a sua, um lembrete: metas mudam o calendário. Comportamentos mudam a vida.\n\nEscolha um comportamento pequeno para começar já na primeira semana de janeiro. Uma conversa que você vem adiando. Um hábito que quer construir. Uma forma diferente de reagir sob pressão.\n\nObrigado a todas as empresas, líderes e profissionais que estiveram com o IPD em 2026. Que 2027 seja de decisões conscientes e resultados consistentes.\n\nFeliz Ano Novo!\n\nInteligência prepara. Comportamento decide.\n\n#FelizAnoNovo #Autoliderança #Liderança"
+}
